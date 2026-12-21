@@ -33,9 +33,6 @@ What all of this means is that if the user got the berth question right, and you
 **State Space (S)**
 | Category | Value | Meaning |
 | :---: | :---: | :---: |
-| Imposed human workload (N-back test) | 0-Back | Low Workload |
-| " | 1-Back | Medium Workload |
-| " | 2-Back | High Workload |
 | Berth Condition | Unblocked | Berth is available |
 | " | Blocked | Berth isn't available |
 | Situational Awareness | High | Human has exceptional awareness of their surroundings |

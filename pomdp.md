@@ -99,3 +99,11 @@ Repeat the given tasks
 
 
 EOC
+
+
+
+notes for the team:
+the library that i was going to use was pomdp-py. i was going to finish this 
+.md file and hand it to an agent to fill out the neccessary parameters in the 
+pomdp-py library. i filled out the tiger.md to practice filling out the pomdp 
+the professor wanted. you guys are working on a cool project, have fun! 
